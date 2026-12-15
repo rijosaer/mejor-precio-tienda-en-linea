@@ -2,7 +2,7 @@
 
 # Mejor Precio · Tienda en línea y comparador de precios
 
-**En vivo:** [mejor-precio-valledupar.netlify.app](https://mejor-precio-valledupar.netlify.app) · Cliente: distribuidor de licores en Valledupar · Desde octubre de 2026
+**En vivo:** [mejorpreciovalledupar.com.co](https://mejorpreciovalledupar.com.co) · Cliente: distribuidor de licores en Valledupar · Desde octubre de 2026
 
 > El código es privado porque pertenece al trabajo con el cliente. Este repositorio es la vitrina del proyecto.
 
